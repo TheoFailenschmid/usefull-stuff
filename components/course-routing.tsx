@@ -1,5 +1,6 @@
 import CYKAlgorithmTool from "./tools/cyk-algorithm"
 import SetOperationsTool from "./tools/set-operations"
+import TruthTableTool from "./tools/truth-table"
 
 export const courses: {
   course: string
@@ -36,6 +37,12 @@ export const courses: {
         name: "Set Operations",
         description: "Collection of tools to perform operations on sets",
         component: SetOperationsTool,
+      },
+      {
+        id: "truth-table",
+        name: "Truth Table Generator",
+        description: "Computes logical formulas and displays their truth tables",
+        component: TruthTableTool,
       },
     ],
   },
