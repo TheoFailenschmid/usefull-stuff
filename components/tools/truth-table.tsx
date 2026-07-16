@@ -1,13 +1,7 @@
 "use client"
 
-import { IconAlertCircle, IconCheck, IconX } from "@tabler/icons-react"
+import { IconAlertCircle, IconCheck } from "@tabler/icons-react"
 import { useEffect, useRef, useState } from "react"
-import {
-  Accordion,
-  AccordionContent,
-  AccordionItem,
-  AccordionTrigger,
-} from "../ui/accordion"
 import { Alert, AlertDescription, AlertTitle } from "../ui/alert"
 import { Badge } from "../ui/badge"
 import { Button } from "../ui/button"
