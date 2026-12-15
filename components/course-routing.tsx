@@ -1,5 +1,6 @@
 import CYKAlgorithmTool from "./tools/cyk-algorithm"
 import StateMinimizationTool from "./tools/state-minimization"
+import RedBlackTreeTool from "./tools/red-black-tree"
 import SetOperationsTool from "./tools/set-operations"
 import TruthTableTool from "./tools/truth-table"
 
@@ -49,8 +50,23 @@ export const courses: {
       {
         id: "truth-table",
         name: "Truth Table Generator",
-        description: "Computes logical formulas and displays their truth tables",
+        description:
+          "Computes logical formulas and displays their truth tables",
         component: TruthTableTool,
+      },
+    ],
+  },
+  {
+    course: "ads",
+    name: "Algorithms and Datastructures",
+    description: "",
+    tools: [
+      {
+        id: "red-black-tree",
+        name: "Red-Black Tree",
+        description:
+          "Step-by-step visualization of push (insert) and pop (delete) in a red-black tree, including the recolouring and rotations of the fixup procedures",
+        component: RedBlackTreeTool,
       },
     ],
   },
