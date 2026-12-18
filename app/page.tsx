@@ -18,7 +18,9 @@ export default function Page() {
   return (
     <div className="flex min-h-screen flex-col">
       <header>
-        <div className="mx-auto flex gap-4 px-4 py-3"></div>
+        <div className="mx-auto flex gap-4 px-4 py-3">
+          <p className="font-heading">SpickING</p>
+        </div>
       </header>
 
       <main className="w-full flex-1 p-6">
@@ -50,7 +52,6 @@ export default function Page() {
                   ))}
               </div>
             </div>
-            
           </div>
         </div>
       </main>

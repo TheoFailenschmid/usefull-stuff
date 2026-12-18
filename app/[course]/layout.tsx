@@ -1,6 +1,5 @@
 "use client"
 
-import { courses } from "@/components/course-routing"
 import { Button } from "@/components/ui/button"
 import {
   DropdownMenu,
@@ -9,6 +8,7 @@ import {
   DropdownMenuTrigger,
 } from "@/components/ui/dropdown-menu"
 import { TypographyMuted } from "@/components/ui/typography"
+import { courses } from "@/data/courses"
 import { IconMenu } from "@tabler/icons-react"
 import Link from "next/link"
 import { use } from "react"
@@ -21,7 +21,7 @@ export default function Layout({
   params: Promise<{ course: string }>
 }>) {
   const { course: courseId } = use(params)
-  const course = courses.find((c) => c.course === courseId)
+  const course = courses.find((c) => c.id === courseId)
 
   return (
     <div className="flex min-h-screen flex-col">
@@ -35,7 +35,7 @@ export default function Layout({
             </DropdownMenuTrigger>
             <DropdownMenuContent className="w-max">
               {courses.map((course) => (
-                <Link key={course.course} href={`/${course.course}`}>
+                <Link key={course.id} href={`/${course.id}`}>
                   <DropdownMenuItem>{course.name}</DropdownMenuItem>
                 </Link>
               ))}

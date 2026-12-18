@@ -1,4 +1,4 @@
-import { courses } from "@/components/course-routing";
+import { courses } from "@/data/courses"
 
 export default async function Page({
   params,
@@ -7,7 +7,7 @@ export default async function Page({
 }) {
   const { tool: toolId, course: courseId } = await params
   const tool = courses
-    .find((c) => c.course === courseId)
+    .find((c) => c.id === courseId)
     ?.tools.find((t) => t.id === toolId)
 
   if (!tool) {
@@ -27,7 +27,7 @@ export default async function Page({
 export function generateStaticParams() {
   return courses.flatMap((course) =>
     course.tools.map((tool) => ({
-      course: course.course,
+      course: course.id,
       tool: tool.id,
     }))
   )
